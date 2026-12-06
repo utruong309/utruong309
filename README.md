@@ -1,8 +1,8 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1200&color=FF69B4&center=true&vCenter=true&width=900&lines=Hi+there+👋%2C+I'm+Uyen+(❛‿❛);Aspiring+Software+Engineer+🌷;)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1200&color=FF69B4&center=true&vCenter=true&width=900&lines=Hi+there+👋%2C+I'm+Uyen+(❛‿❛);Aspiring+Software+Engineer+👩🏻‍💻;)](https://git.io/typing-svg)
 
 ## About me 🪿
 
-- I'm currently studying CS & Math at Bryn Mawr College. This summer, I'll be joining Frizzle (YC S25) as a SWE Intern, working on an AI grading system for Math teachers ✏️ 
+- I'm currently studying CS & Math at Bryn Mawr College. Next summer, I'll be joining Robinhood as a SWE Intern in the Menlo Park office!
 - I'm proficient in full-stack development, especially backend infrastructure and API design. Lately, I'm learning distributed systems and AGI, mostly because I want to build better productivity tools that can automate manual, repetitive work 💤
 - I contribute to open source as well and find it one of the best ways to get better at coding 🔍
 - Outside of work, you'll find me posting my food takes on Beli 😋🥢, rewatching HIMYM/Stranger Things for the nth time 🍿, taking film photos 🎞️, or trying out a new cooking recipe 🧂
